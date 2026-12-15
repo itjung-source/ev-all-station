@@ -149,17 +149,4 @@ const lc=L.control.layers(null,overlays,{collapsed:false}).addTo(map);
 })();
 function fit(){try{map.invalidateSize();if(poiBounds)map.fitBounds(poiBounds.pad(0.6),{maxZoom:11,animate:false});placeLabels();}catch(e){}}
 window.addEventListener('load',function(){setTimeout(fit,200)});setTimeout(fit,400);
-</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js');});}</script><style>
- #appsw{position:absolute;z-index:1001;bottom:22px;left:50%;transform:translateX(-50%);display:none;background:#fff;
-   border-radius:22px;box-shadow:0 2px 8px rgba(0,0,0,.35);padding:3px;font-family:'Segoe UI',Tahoma,sans-serif;white-space:nowrap}
- #appsw a{display:inline-block;padding:8px 16px;border-radius:19px;font-size:14px;font-weight:700;color:#0288d1;text-decoration:none}
- #appsw a.on{background:#0288d1;color:#fff}
-</style>
-<div id="appsw"><a id="sw-all" href="/ev-all-station/?app=1">⚡ ทุกสถานี</a><a id="sw-trip" href="/my_trip/?app=1">🧳 My Trip</a></div>
-<script>(function(){
- var inApp=/[?&]app=1/.test(location.search)||document.referrer.indexOf('android-app://')===0;
- try{if(inApp)sessionStorage.setItem('evapp','1');inApp=inApp||sessionStorage.getItem('evapp')==='1';}catch(e){}
- if(!inApp)return;
- document.getElementById(location.pathname.indexOf('/my_trip')===0?'sw-trip':'sw-all').className='on';
- document.getElementById('appsw').style.display='block';
-})();</script></body></html>
+</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js');});}</script></body></html>
